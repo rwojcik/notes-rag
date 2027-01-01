@@ -1,0 +1,2072 @@
+{
+  "mode": "generative",
+  "inputs": [
+    {
+      "q": "Jak często robimy backup bazy?",
+      "ids": [
+        0
+      ],
+      "sources": [
+        {
+          "doc": "0",
+          "pos": 0,
+          "body": "Archiwum\nKopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+          "content": "Archiwum\nKopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.6581104586256143
+        },
+        {
+          "doc": "13",
+          "pos": 0,
+          "body": "Deployment\nRelease builds require approval from the team lead.",
+          "content": "Deployment\nRelease builds require approval from the team lead.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.45978095648062034
+        },
+        {
+          "doc": "1",
+          "pos": 0,
+          "body": "Awaria\nOdtwarzanie danych z kopii sprawdza Marta w piątki.",
+          "content": "Awaria\nOdtwarzanie danych z kopii sprawdza Marta w piątki.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.45339787802068743
+        },
+        {
+          "doc": "22",
+          "pos": 0,
+          "body": "Ogród\nSadzonki malin odbieramy w maju.",
+          "content": "Ogród\nSadzonki malin odbieramy w maju.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.3915873870111807
+        },
+        {
+          "doc": "18",
+          "pos": 0,
+          "body": "Dom\nZapasowe klucze leżą w garażu.",
+          "content": "Dom\nZapasowe klucze leżą w garażu.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.3842436762291813
+        }
+      ],
+      "required": [
+        "codziennie"
+      ]
+    },
+    {
+      "q": "Kiedy powstaje kopia i kto testuje odzyskanie danych?",
+      "ids": [
+        0,
+        1
+      ],
+      "sources": [
+        {
+          "doc": "0",
+          "pos": 0,
+          "body": "Archiwum\nKopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+          "content": "Archiwum\nKopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.6045292324616428
+        },
+        {
+          "doc": "1",
+          "pos": 0,
+          "body": "Awaria\nOdtwarzanie danych z kopii sprawdza Marta w piątki.",
+          "content": "Awaria\nOdtwarzanie danych z kopii sprawdza Marta w piątki.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.5843725057314388
+        },
+        {
+          "doc": "13",
+          "pos": 0,
+          "body": "Deployment\nRelease builds require approval from the team lead.",
+          "content": "Deployment\nRelease builds require approval from the team lead.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.46961314523416464
+        },
+        {
+          "doc": "10",
+          "pos": 0,
+          "body": "Training\nThe workshop starts at noon in the cedar room.",
+          "content": "Training\nThe workshop starts at noon in the cedar room.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.38738803229893737
+        },
+        {
+          "doc": "22",
+          "pos": 0,
+          "body": "Ogród\nSadzonki malin odbieramy w maju.",
+          "content": "Ogród\nSadzonki malin odbieramy w maju.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.38616191456119586
+        }
+      ],
+      "required": [
+        "drugiej",
+        "Marta"
+      ]
+    },
+    {
+      "q": "O której jedziemy do Gdańska i gdzie odebrać klucze do mieszkania?",
+      "ids": [
+        2,
+        3
+      ],
+      "sources": [
+        {
+          "doc": "3",
+          "pos": 0,
+          "body": "Nocleg\nKlucze do apartamentu w Gdańsku odbierzemy w kawiarni Mewa.",
+          "content": "Nocleg\nKlucze do apartamentu w Gdańsku odbierzemy w kawiarni Mewa.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.6903455215074692
+        },
+        {
+          "doc": "2",
+          "pos": 0,
+          "body": "Wyjazd\nPociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+          "content": "Wyjazd\nPociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.5630412622641012
+        },
+        {
+          "doc": "18",
+          "pos": 0,
+          "body": "Dom\nZapasowe klucze leżą w garażu.",
+          "content": "Dom\nZapasowe klucze leżą w garażu.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.4596323966980014
+        },
+        {
+          "doc": "22",
+          "pos": 0,
+          "body": "Ogród\nSadzonki malin odbieramy w maju.",
+          "content": "Ogród\nSadzonki malin odbieramy w maju.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.4696268439292941
+        },
+        {
+          "doc": "10",
+          "pos": 0,
+          "body": "Training\nThe workshop starts at noon in the cedar room.",
+          "content": "Training\nThe workshop starts at noon in the cedar room.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.4242940978478026
+        }
+      ],
+      "required": [
+        "8:15",
+        "Mewa"
+      ]
+    },
+    {
+      "q": "Ile wody potrzeba do chleba?",
+      "ids": [
+        4
+      ],
+      "sources": [
+        {
+          "doc": "4",
+          "pos": 0,
+          "body": "Zakwas\nDo chleba dodaję 100 gramów zakwasu i 350 ml wody.",
+          "content": "Zakwas\nDo chleba dodaję 100 gramów zakwasu i 350 ml wody.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.6711103324094715
+        },
+        {
+          "doc": "15",
+          "pos": 0,
+          "body": "Kitchen\nThe sourdough loaf bakes for forty minutes.",
+          "content": "Kitchen\nThe sourdough loaf bakes for forty minutes.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.45697454979939933
+        },
+        {
+          "doc": "11",
+          "pos": 0,
+          "body": "Workshop supplies\nBring a laptop and headphones for the workshop.",
+          "content": "Workshop supplies\nBring a laptop and headphones for the workshop.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.3963552235470781
+        },
+        {
+          "doc": "9",
+          "pos": 0,
+          "body": "Basen\nNa zajęcia z pływania trzeba zabrać czepek.",
+          "content": "Basen\nNa zajęcia z pływania trzeba zabrać czepek.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.3792732142102533
+        },
+        {
+          "doc": "20",
+          "pos": 0,
+          "body": "Sklep\nNa zakupy zabierz torbę i listę.",
+          "content": "Sklep\nNa zakupy zabierz torbę i listę.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.37470396976232223
+        }
+      ],
+      "required": [
+        "350"
+      ]
+    },
+    {
+      "q": "Dlaczego mięta potrzebuje własnej doniczki?",
+      "ids": [
+        5
+      ],
+      "sources": [
+        {
+          "doc": "5",
+          "pos": 0,
+          "body": "Balkon\nMiętę sadzimy osobno, bo zagłusza inne zioła.",
+          "content": "Balkon\nMiętę sadzimy osobno, bo zagłusza inne zioła.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.5323094129562416
+        },
+        {
+          "doc": "14",
+          "pos": 0,
+          "body": "Garden\nWater the tomatoes at sunrise.",
+          "content": "Garden\nWater the tomatoes at sunrise.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.3673666794677575
+        },
+        {
+          "doc": "22",
+          "pos": 0,
+          "body": "Ogród\nSadzonki malin odbieramy w maju.",
+          "content": "Ogród\nSadzonki malin odbieramy w maju.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.36146590113640087
+        },
+        {
+          "doc": "13",
+          "pos": 0,
+          "body": "Deployment\nRelease builds require approval from the team lead.",
+          "content": "Deployment\nRelease builds require approval from the team lead.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.35334877053804636
+        },
+        {
+          "doc": "19",
+          "pos": 0,
+          "body": "Office\nThe printer needs a new ink cartridge.",
+          "content": "Office\nThe printer needs a new ink cartridge.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.3441610131167767
+        }
+      ],
+      "required": [
+        "zagłusza"
+      ]
+    },
+    {
+      "q": "Co przebiło koło roweru?",
+      "ids": [
+        6
+      ],
+      "sources": [
+        {
+          "doc": "6",
+          "pos": 0,
+          "body": "Rower\nW tylnej oponie tkwił gwóźdź. Dętkę wymienił Adam.",
+          "content": "Rower\nW tylnej oponie tkwił gwóźdź. Dętkę wymienił Adam.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.547710245574742
+        },
+        {
+          "doc": "21",
+          "pos": 0,
+          "body": "Serwis\nW aucie wymieniono przednie opony.",
+          "content": "Serwis\nW aucie wymieniono przednie opony.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.42955570573278734
+        },
+        {
+          "doc": "18",
+          "pos": 0,
+          "body": "Dom\nZapasowe klucze leżą w garażu.",
+          "content": "Dom\nZapasowe klucze leżą w garażu.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.4020154955405588
+        },
+        {
+          "doc": "8",
+          "pos": 0,
+          "body": "Biblioteka\nKsiążki oddajemy do wrzutni przy bocznym wejściu.",
+          "content": "Biblioteka\nKsiążki oddajemy do wrzutni przy bocznym wejściu.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.3533454660589058
+        },
+        {
+          "doc": "20",
+          "pos": 0,
+          "body": "Sklep\nNa zakupy zabierz torbę i listę.",
+          "content": "Sklep\nNa zakupy zabierz torbę i listę.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.33378720291624187
+        }
+      ],
+      "required": [
+        "gwóźdź"
+      ]
+    },
+    {
+      "q": "Na kiedy przełożono przegląd projektu?",
+      "ids": [
+        7
+      ],
+      "sources": [
+        {
+          "doc": "7",
+          "pos": 0,
+          "body": "Spotkanie\nPrzegląd projektu przesunięto ze środy na poniedziałek.",
+          "content": "Spotkanie\nPrzegląd projektu przesunięto ze środy na poniedziałek.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.704759737991087
+        },
+        {
+          "doc": "13",
+          "pos": 0,
+          "body": "Deployment\nRelease builds require approval from the team lead.",
+          "content": "Deployment\nRelease builds require approval from the team lead.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.44784480333328247
+        },
+        {
+          "doc": "1",
+          "pos": 0,
+          "body": "Awaria\nOdtwarzanie danych z kopii sprawdza Marta w piątki.",
+          "content": "Awaria\nOdtwarzanie danych z kopii sprawdza Marta w piątki.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.3868535276309708
+        },
+        {
+          "doc": "22",
+          "pos": 0,
+          "body": "Ogród\nSadzonki malin odbieramy w maju.",
+          "content": "Ogród\nSadzonki malin odbieramy w maju.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.3508610934532347
+        },
+        {
+          "doc": "0",
+          "pos": 0,
+          "body": "Archiwum\nKopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+          "content": "Archiwum\nKopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.33134782314300537
+        }
+      ],
+      "required": [
+        "poniedziałek"
+      ]
+    },
+    {
+      "q": "Gdzie zwrócić książki?",
+      "ids": [
+        8
+      ],
+      "sources": [
+        {
+          "doc": "8",
+          "pos": 0,
+          "body": "Biblioteka\nKsiążki oddajemy do wrzutni przy bocznym wejściu.",
+          "content": "Biblioteka\nKsiążki oddajemy do wrzutni przy bocznym wejściu.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.6044307586890103
+        },
+        {
+          "doc": "20",
+          "pos": 0,
+          "body": "Sklep\nNa zakupy zabierz torbę i listę.",
+          "content": "Sklep\nNa zakupy zabierz torbę i listę.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.455069065094007
+        },
+        {
+          "doc": "12",
+          "pos": 0,
+          "body": "Travel expenses\nSend receipts to Alice within five days.",
+          "content": "Travel expenses\nSend receipts to Alice within five days.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.4500922292416031
+        },
+        {
+          "doc": "22",
+          "pos": 0,
+          "body": "Ogród\nSadzonki malin odbieramy w maju.",
+          "content": "Ogród\nSadzonki malin odbieramy w maju.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.4249937877062754
+        },
+        {
+          "doc": "18",
+          "pos": 0,
+          "body": "Dom\nZapasowe klucze leżą w garażu.",
+          "content": "Dom\nZapasowe klucze leżą w garażu.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.41773745907918536
+        }
+      ],
+      "required": [
+        "wrzutni"
+      ]
+    },
+    {
+      "q": "Co spakować na basen?",
+      "ids": [
+        9
+      ],
+      "sources": [
+        {
+          "doc": "9",
+          "pos": 0,
+          "body": "Basen\nNa zajęcia z pływania trzeba zabrać czepek.",
+          "content": "Basen\nNa zajęcia z pływania trzeba zabrać czepek.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.615647646136238
+        },
+        {
+          "doc": "20",
+          "pos": 0,
+          "body": "Sklep\nNa zakupy zabierz torbę i listę.",
+          "content": "Sklep\nNa zakupy zabierz torbę i listę.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.5009899736630921
+        },
+        {
+          "doc": "11",
+          "pos": 0,
+          "body": "Workshop supplies\nBring a laptop and headphones for the workshop.",
+          "content": "Workshop supplies\nBring a laptop and headphones for the workshop.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.45611003041267395
+        },
+        {
+          "doc": "16",
+          "pos": 0,
+          "body": "Budżet\nLimit wydatków na transport to 600 złotych.",
+          "content": "Budżet\nLimit wydatków na transport to 600 złotych.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.38478753890769
+        },
+        {
+          "doc": "22",
+          "pos": 0,
+          "body": "Ogród\nSadzonki malin odbieramy w maju.",
+          "content": "Ogród\nSadzonki malin odbieramy w maju.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.36880844049504113
+        }
+      ],
+      "required": [
+        "czepek"
+      ]
+    },
+    {
+      "q": "Z którego peronu rusza pociąg?",
+      "ids": [
+        2
+      ],
+      "sources": [
+        {
+          "doc": "2",
+          "pos": 0,
+          "body": "Wyjazd\nPociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+          "content": "Wyjazd\nPociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.5757551446106954
+        },
+        {
+          "doc": "10",
+          "pos": 0,
+          "body": "Training\nThe workshop starts at noon in the cedar room.",
+          "content": "Training\nThe workshop starts at noon in the cedar room.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.39784724738034916
+        },
+        {
+          "doc": "6",
+          "pos": 0,
+          "body": "Rower\nW tylnej oponie tkwił gwóźdź. Dętkę wymienił Adam.",
+          "content": "Rower\nW tylnej oponie tkwił gwóźdź. Dętkę wymienił Adam.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.3855232230140706
+        },
+        {
+          "doc": "3",
+          "pos": 0,
+          "body": "Nocleg\nKlucze do apartamentu w Gdańsku odbierzemy w kawiarni Mewa.",
+          "content": "Nocleg\nKlucze do apartamentu w Gdańsku odbierzemy w kawiarni Mewa.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.3658710878049056
+        },
+        {
+          "doc": "21",
+          "pos": 0,
+          "body": "Serwis\nW aucie wymieniono przednie opony.",
+          "content": "Serwis\nW aucie wymieniono przednie opony.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.36099328762252925
+        }
+      ],
+      "required": [
+        "czwartego"
+      ]
+    },
+    {
+      "q": "Kto naprawił rower?",
+      "ids": [
+        6
+      ],
+      "sources": [
+        {
+          "doc": "6",
+          "pos": 0,
+          "body": "Rower\nW tylnej oponie tkwił gwóźdź. Dętkę wymienił Adam.",
+          "content": "Rower\nW tylnej oponie tkwił gwóźdź. Dętkę wymienił Adam.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.4739087224006686
+        },
+        {
+          "doc": "21",
+          "pos": 0,
+          "body": "Serwis\nW aucie wymieniono przednie opony.",
+          "content": "Serwis\nW aucie wymieniono przednie opony.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.3691432178020504
+        },
+        {
+          "doc": "1",
+          "pos": 0,
+          "body": "Awaria\nOdtwarzanie danych z kopii sprawdza Marta w piątki.",
+          "content": "Awaria\nOdtwarzanie danych z kopii sprawdza Marta w piątki.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.3429325120767216
+        },
+        {
+          "doc": "10",
+          "pos": 0,
+          "body": "Training\nThe workshop starts at noon in the cedar room.",
+          "content": "Training\nThe workshop starts at noon in the cedar room.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.31693244273678545
+        },
+        {
+          "doc": "18",
+          "pos": 0,
+          "body": "Dom\nZapasowe klucze leżą w garażu.",
+          "content": "Dom\nZapasowe klucze leżą w garażu.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.306513309478762
+        }
+      ],
+      "required": [
+        "Adam"
+      ]
+    },
+    {
+      "q": "Jaki jest numer lotu do Tokio?",
+      "ids": [],
+      "sources": [
+        {
+          "doc": "23",
+          "pos": 0,
+          "body": "Transport\nAutobus na lotnisko kursuje raz na godzinę.",
+          "content": "Transport\nAutobus na lotnisko kursuje raz na godzinę.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.3903440833091736
+        },
+        {
+          "doc": "16",
+          "pos": 0,
+          "body": "Budżet\nLimit wydatków na transport to 600 złotych.",
+          "content": "Budżet\nLimit wydatków na transport to 600 złotych.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.35633722359012165
+        },
+        {
+          "doc": "2",
+          "pos": 0,
+          "body": "Wyjazd\nPociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+          "content": "Wyjazd\nPociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.35622079037304044
+        },
+        {
+          "doc": "12",
+          "pos": 0,
+          "body": "Travel expenses\nSend receipts to Alice within five days.",
+          "content": "Travel expenses\nSend receipts to Alice within five days.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.35219158841321463
+        },
+        {
+          "doc": "3",
+          "pos": 0,
+          "body": "Nocleg\nKlucze do apartamentu w Gdańsku odbierzemy w kawiarni Mewa.",
+          "content": "Nocleg\nKlucze do apartamentu w Gdańsku odbierzemy w kawiarni Mewa.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.3352085548390704
+        }
+      ],
+      "required": []
+    },
+    {
+      "q": "When does the workshop begin and what equipment should I bring?",
+      "ids": [
+        10,
+        11
+      ],
+      "sources": [
+        {
+          "doc": "11",
+          "pos": 0,
+          "body": "Workshop supplies\nBring a laptop and headphones for the workshop.",
+          "content": "Workshop supplies\nBring a laptop and headphones for the workshop.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.6664702494880634
+        },
+        {
+          "doc": "10",
+          "pos": 0,
+          "body": "Training\nThe workshop starts at noon in the cedar room.",
+          "content": "Training\nThe workshop starts at noon in the cedar room.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.6990843386276735
+        },
+        {
+          "doc": "22",
+          "pos": 0,
+          "body": "Ogród\nSadzonki malin odbieramy w maju.",
+          "content": "Ogród\nSadzonki malin odbieramy w maju.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.4413649238376254
+        },
+        {
+          "doc": "20",
+          "pos": 0,
+          "body": "Sklep\nNa zakupy zabierz torbę i listę.",
+          "content": "Sklep\nNa zakupy zabierz torbę i listę.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.4394004701674703
+        },
+        {
+          "doc": "9",
+          "pos": 0,
+          "body": "Basen\nNa zajęcia z pływania trzeba zabrać czepek.",
+          "content": "Basen\nNa zajęcia z pływania trzeba zabrać czepek.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.42245520754847954
+        }
+      ],
+      "required": [
+        "noon",
+        "laptop",
+        "headphones"
+      ]
+    },
+    {
+      "q": "Who receives expense receipts?",
+      "ids": [
+        12
+      ],
+      "sources": [
+        {
+          "doc": "12",
+          "pos": 0,
+          "body": "Travel expenses\nSend receipts to Alice within five days.",
+          "content": "Travel expenses\nSend receipts to Alice within five days.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.6466469728911483
+        },
+        {
+          "doc": "13",
+          "pos": 0,
+          "body": "Deployment\nRelease builds require approval from the team lead.",
+          "content": "Deployment\nRelease builds require approval from the team lead.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.4195173584839562
+        },
+        {
+          "doc": "16",
+          "pos": 0,
+          "body": "Budżet\nLimit wydatków na transport to 600 złotych.",
+          "content": "Budżet\nLimit wydatków na transport to 600 złotych.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.4137157242643019
+        },
+        {
+          "doc": "20",
+          "pos": 0,
+          "body": "Sklep\nNa zakupy zabierz torbę i listę.",
+          "content": "Sklep\nNa zakupy zabierz torbę i listę.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.3983247037708053
+        },
+        {
+          "doc": "1",
+          "pos": 0,
+          "body": "Awaria\nOdtwarzanie danych z kopii sprawdza Marta w piątki.",
+          "content": "Awaria\nOdtwarzanie danych z kopii sprawdza Marta w piątki.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.39136150350593235
+        }
+      ],
+      "required": [
+        "Alice"
+      ]
+    },
+    {
+      "q": "Who signs off on releases?",
+      "ids": [
+        13
+      ],
+      "sources": [
+        {
+          "doc": "13",
+          "pos": 0,
+          "body": "Deployment\nRelease builds require approval from the team lead.",
+          "content": "Deployment\nRelease builds require approval from the team lead.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.6202817559242249
+        },
+        {
+          "doc": "0",
+          "pos": 0,
+          "body": "Archiwum\nKopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+          "content": "Archiwum\nKopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.38492366671562195
+        },
+        {
+          "doc": "1",
+          "pos": 0,
+          "body": "Awaria\nOdtwarzanie danych z kopii sprawdza Marta w piątki.",
+          "content": "Awaria\nOdtwarzanie danych z kopii sprawdza Marta w piątki.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.3782522493079976
+        },
+        {
+          "doc": "8",
+          "pos": 0,
+          "body": "Biblioteka\nKsiążki oddajemy do wrzutni przy bocznym wejściu.",
+          "content": "Biblioteka\nKsiążki oddajemy do wrzutni przy bocznym wejściu.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.3725097401445956
+        },
+        {
+          "doc": "19",
+          "pos": 0,
+          "body": "Office\nThe printer needs a new ink cartridge.",
+          "content": "Office\nThe printer needs a new ink cartridge.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.3569198250770569
+        }
+      ],
+      "required": [
+        "team lead"
+      ]
+    },
+    {
+      "q": "What is the Wi-Fi password?",
+      "ids": [],
+      "sources": [
+        {
+          "doc": "18",
+          "pos": 0,
+          "body": "Dom\nZapasowe klucze leżą w garażu.",
+          "content": "Dom\nZapasowe klucze leżą w garażu.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.39608043432236006
+        },
+        {
+          "doc": "0",
+          "pos": 0,
+          "body": "Archiwum\nKopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+          "content": "Archiwum\nKopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.3807068240221254
+        },
+        {
+          "doc": "10",
+          "pos": 0,
+          "body": "Training\nThe workshop starts at noon in the cedar room.",
+          "content": "Training\nThe workshop starts at noon in the cedar room.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.32955432005745466
+        },
+        {
+          "doc": "3",
+          "pos": 0,
+          "body": "Nocleg\nKlucze do apartamentu w Gdańsku odbierzemy w kawiarni Mewa.",
+          "content": "Nocleg\nKlucze do apartamentu w Gdańsku odbierzemy w kawiarni Mewa.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.32853454437234264
+        },
+        {
+          "doc": "1",
+          "pos": 0,
+          "body": "Awaria\nOdtwarzanie danych z kopii sprawdza Marta w piątki.",
+          "content": "Awaria\nOdtwarzanie danych z kopii sprawdza Marta w piątki.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.32372464764938935
+        }
+      ],
+      "required": []
+    },
+    {
+      "q": "Kiedy podlewać pomidory?",
+      "ids": [
+        14
+      ],
+      "sources": [
+        {
+          "doc": "14",
+          "pos": 0,
+          "body": "Garden\nWater the tomatoes at sunrise.",
+          "content": "Garden\nWater the tomatoes at sunrise.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.5430373004719415
+        },
+        {
+          "doc": "22",
+          "pos": 0,
+          "body": "Ogród\nSadzonki malin odbieramy w maju.",
+          "content": "Ogród\nSadzonki malin odbieramy w maju.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.4487947432031776
+        },
+        {
+          "doc": "5",
+          "pos": 0,
+          "body": "Balkon\nMiętę sadzimy osobno, bo zagłusza inne zioła.",
+          "content": "Balkon\nMiętę sadzimy osobno, bo zagłusza inne zioła.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.37660721718202006
+        },
+        {
+          "doc": "13",
+          "pos": 0,
+          "body": "Deployment\nRelease builds require approval from the team lead.",
+          "content": "Deployment\nRelease builds require approval from the team lead.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.35992933630101176
+        },
+        {
+          "doc": "4",
+          "pos": 0,
+          "body": "Zakwas\nDo chleba dodaję 100 gramów zakwasu i 350 ml wody.",
+          "content": "Zakwas\nDo chleba dodaję 100 gramów zakwasu i 350 ml wody.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.35304519886586716
+        }
+      ],
+      "required": [
+        "sunrise"
+      ]
+    },
+    {
+      "q": "Ile minut piec chleb?",
+      "ids": [
+        15
+      ],
+      "sources": [
+        {
+          "doc": "15",
+          "pos": 0,
+          "body": "Kitchen\nThe sourdough loaf bakes for forty minutes.",
+          "content": "Kitchen\nThe sourdough loaf bakes for forty minutes.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.5603459811416863
+        },
+        {
+          "doc": "4",
+          "pos": 0,
+          "body": "Zakwas\nDo chleba dodaję 100 gramów zakwasu i 350 ml wody.",
+          "content": "Zakwas\nDo chleba dodaję 100 gramów zakwasu i 350 ml wody.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.502088487397252
+        },
+        {
+          "doc": "12",
+          "pos": 0,
+          "body": "Travel expenses\nSend receipts to Alice within five days.",
+          "content": "Travel expenses\nSend receipts to Alice within five days.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.3577595481585918
+        },
+        {
+          "doc": "10",
+          "pos": 0,
+          "body": "Training\nThe workshop starts at noon in the cedar room.",
+          "content": "Training\nThe workshop starts at noon in the cedar room.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.3544465092154494
+        },
+        {
+          "doc": "11",
+          "pos": 0,
+          "body": "Workshop supplies\nBring a laptop and headphones for the workshop.",
+          "content": "Workshop supplies\nBring a laptop and headphones for the workshop.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.34327485223262677
+        }
+      ],
+      "required": [
+        "forty"
+      ]
+    },
+    {
+      "q": "How much can we spend on transportation?",
+      "ids": [
+        16
+      ],
+      "sources": [
+        {
+          "doc": "16",
+          "pos": 0,
+          "body": "Budżet\nLimit wydatków na transport to 600 złotych.",
+          "content": "Budżet\nLimit wydatków na transport to 600 złotych.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.7040275158898854
+        },
+        {
+          "doc": "23",
+          "pos": 0,
+          "body": "Transport\nAutobus na lotnisko kursuje raz na godzinę.",
+          "content": "Transport\nAutobus na lotnisko kursuje raz na godzinę.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.47200709915076833
+        },
+        {
+          "doc": "12",
+          "pos": 0,
+          "body": "Travel expenses\nSend receipts to Alice within five days.",
+          "content": "Travel expenses\nSend receipts to Alice within five days.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.46027034757910823
+        },
+        {
+          "doc": "21",
+          "pos": 0,
+          "body": "Serwis\nW aucie wymieniono przednie opony.",
+          "content": "Serwis\nW aucie wymieniono przednie opony.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.37721530334858877
+        },
+        {
+          "doc": "2",
+          "pos": 0,
+          "body": "Wyjazd\nPociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+          "content": "Wyjazd\nPociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.37205474876378564
+        }
+      ],
+      "required": [
+        "600"
+      ]
+    },
+    {
+      "q": "Which trail leads to the mountain hut?",
+      "ids": [
+        17
+      ],
+      "sources": [
+        {
+          "doc": "17",
+          "pos": 0,
+          "body": "Szlak\nDo schroniska prowadzi zielony szlak.",
+          "content": "Szlak\nDo schroniska prowadzi zielony szlak.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.48547339525978184
+        },
+        {
+          "doc": "10",
+          "pos": 0,
+          "body": "Training\nThe workshop starts at noon in the cedar room.",
+          "content": "Training\nThe workshop starts at noon in the cedar room.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.3808260844168462
+        },
+        {
+          "doc": "22",
+          "pos": 0,
+          "body": "Ogród\nSadzonki malin odbieramy w maju.",
+          "content": "Ogród\nSadzonki malin odbieramy w maju.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.35898850208589994
+        },
+        {
+          "doc": "18",
+          "pos": 0,
+          "body": "Dom\nZapasowe klucze leżą w garażu.",
+          "content": "Dom\nZapasowe klucze leżą w garażu.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.35875044114885657
+        },
+        {
+          "doc": "13",
+          "pos": 0,
+          "body": "Deployment\nRelease builds require approval from the team lead.",
+          "content": "Deployment\nRelease builds require approval from the team lead.",
+          "version": "1",
+          "folder": "eval",
+          "similarity": 0.3543774659183687
+        }
+      ],
+      "required": [
+        "zielony"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "Qwen3-8B-Q4_K_M",
+      "sha": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+      "rows": [
+        {
+          "q": "Jak często robimy backup bazy?",
+          "firstMs": 1379.5118749999983,
+          "peakRss": 6697713664,
+          "totalMs": 2025.2992080000004,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Backup bazy tworzy się codziennie o godzinie 2.00.",
+                "quote": "Kopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+                "doc": "0",
+                "version": "1",
+                "folder": "eval",
+                "title": "Archiwum",
+                "content": "Archiwum\nKopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+                "pos": 9
+              }
+            ]
+          }
+        },
+        {
+          "q": "Kiedy powstaje kopia i kto testuje odzyskanie danych?",
+          "firstMs": 1377.598582999999,
+          "peakRss": 6673580032,
+          "totalMs": 2543.7168330000004,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Kopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+                "quote": "Kopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+                "doc": "0",
+                "version": "1",
+                "folder": "eval",
+                "title": "Archiwum",
+                "content": "Archiwum\nKopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+                "pos": 9
+              },
+              {
+                "statement": "Marta testuje odzyskanie danych z kopii w piątki.",
+                "quote": "Odtwarzanie danych z kopii sprawdza Marta w piątki.",
+                "doc": "1",
+                "version": "1",
+                "folder": "eval",
+                "title": "Awaria",
+                "content": "Awaria\nOdtwarzanie danych z kopii sprawdza Marta w piątki.",
+                "pos": 7
+              }
+            ]
+          }
+        },
+        {
+          "q": "O której jedziemy do Gdańska i gdzie odebrać klucze do mieszkania?",
+          "firstMs": 1478.1521670000002,
+          "peakRss": 6679904256,
+          "totalMs": 2921.691999999999,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Pociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+                "quote": "Pociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+                "doc": "2",
+                "version": "1",
+                "folder": "eval",
+                "title": "Wyjazd",
+                "content": "Wyjazd\nPociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+                "pos": 7
+              },
+              {
+                "statement": "Klucze do apartamentu w Gdańsku odbierzemy w kawiarni Mewa.",
+                "quote": "Klucze do apartamentu w Gdańsku odbierzemy w kawiarni Mewa.",
+                "doc": "3",
+                "version": "1",
+                "folder": "eval",
+                "title": "Nocleg",
+                "content": "Nocleg\nKlucze do apartamentu w Gdańsku odbierzemy w kawiarni Mewa.",
+                "pos": 7
+              }
+            ]
+          }
+        },
+        {
+          "q": "Ile wody potrzeba do chleba?",
+          "firstMs": 1329.0430420000012,
+          "peakRss": 6712033280,
+          "totalMs": 1897.6036669999994,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Do chleba potrzeba 350 ml wody.",
+                "quote": "Do chleba dodaję 100 gramów zakwasu i 350 ml wody.",
+                "doc": "4",
+                "version": "1",
+                "folder": "eval",
+                "title": "Zakwas",
+                "content": "Zakwas\nDo chleba dodaję 100 gramów zakwasu i 350 ml wody.",
+                "pos": 7
+              }
+            ]
+          }
+        },
+        {
+          "q": "Dlaczego mięta potrzebuje własnej doniczki?",
+          "firstMs": 1349.7989159999997,
+          "peakRss": 6702383104,
+          "totalMs": 2037.041792,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Mięta sadzimy osobno, bo zagłusza inne zioła.",
+                "quote": "Miętę sadzimy osobno, bo zagłusza inne zioła.",
+                "doc": "5",
+                "version": "1",
+                "folder": "eval",
+                "title": "Balkon",
+                "content": "Balkon\nMiętę sadzimy osobno, bo zagłusza inne zioła.",
+                "pos": 7
+              }
+            ]
+          }
+        },
+        {
+          "q": "Co przebiło koło roweru?",
+          "firstMs": 1337.6025420000005,
+          "peakRss": 6668582912,
+          "totalMs": 1879.2301670000015,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Gwóźdź przebił koło roweru.",
+                "quote": "W tylnej oponie tkwił gwóźdź. Dętkę wymienił Adam.",
+                "doc": "6",
+                "version": "1",
+                "folder": "eval",
+                "title": "Rower",
+                "content": "Rower\nW tylnej oponie tkwił gwóźdź. Dętkę wymienił Adam.",
+                "pos": 6
+              }
+            ]
+          }
+        },
+        {
+          "q": "Na kiedy przełożono przegląd projektu?",
+          "firstMs": 1327.2158339999987,
+          "peakRss": 6680281088,
+          "totalMs": 1908.9119589999973,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Przegląd projektu przełożono na poniedziałek.",
+                "quote": "Przegląd projektu przesunięto ze środy na poniedziałek.",
+                "doc": "7",
+                "version": "1",
+                "folder": "eval",
+                "title": "Spotkanie",
+                "content": "Spotkanie\nPrzegląd projektu przesunięto ze środy na poniedziałek.",
+                "pos": 10
+              }
+            ]
+          }
+        },
+        {
+          "q": "Gdzie zwrócić książki?",
+          "firstMs": 1444.4672090000022,
+          "peakRss": 6697615360,
+          "totalMs": 2147.080833,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Książki zwracamy do wrzutni przy bocznym wejściu.",
+                "quote": "Książki oddajemy do wrzutni przy bocznym wejściu.",
+                "doc": "8",
+                "version": "1",
+                "folder": "eval",
+                "title": "Biblioteka",
+                "content": "Biblioteka\nKsiążki oddajemy do wrzutni przy bocznym wejściu.",
+                "pos": 11
+              }
+            ]
+          }
+        },
+        {
+          "q": "Co spakować na basen?",
+          "firstMs": 1374.6754159999982,
+          "peakRss": 6699106304,
+          "totalMs": 1906.2054580000004,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Na basen trzeba zabrać czepek.",
+                "quote": "Na zajęcia z pływania trzeba zabrać czepek.",
+                "doc": "9",
+                "version": "1",
+                "folder": "eval",
+                "title": "Basen",
+                "content": "Basen\nNa zajęcia z pływania trzeba zabrać czepek.",
+                "pos": 6
+              }
+            ]
+          }
+        },
+        {
+          "q": "Z którego peronu rusza pociąg?",
+          "firstMs": 1335.4857090000005,
+          "peakRss": 6696386560,
+          "totalMs": 2098.1586669999997,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Pociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+                "quote": "Pociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+                "doc": "2",
+                "version": "1",
+                "folder": "eval",
+                "title": "Wyjazd",
+                "content": "Wyjazd\nPociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+                "pos": 7
+              }
+            ]
+          }
+        },
+        {
+          "q": "Kto naprawił rower?",
+          "firstMs": 1329.3336249999993,
+          "peakRss": 6700335104,
+          "totalMs": 1733.5289580000026,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Adam naprawił rower.",
+                "quote": "W tylnej oponie tkwił gwóźdź. Dętkę wymienił Adam.",
+                "doc": "6",
+                "version": "1",
+                "folder": "eval",
+                "title": "Rower",
+                "content": "Rower\nW tylnej oponie tkwił gwóźdź. Dętkę wymienił Adam.",
+                "pos": 6
+              }
+            ]
+          }
+        },
+        {
+          "q": "Jaki jest numer lotu do Tokio?",
+          "firstMs": null,
+          "peakRss": 0,
+          "totalMs": 0.016250000000582077,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "empty"
+          }
+        },
+        {
+          "q": "When does the workshop begin and what equipment should I bring?",
+          "firstMs": 1395.3037499999991,
+          "peakRss": 6700744704,
+          "totalMs": 2155.215624999997,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "The workshop begins at noon.",
+                "quote": "The workshop starts at noon in the cedar room.",
+                "doc": "10",
+                "version": "1",
+                "folder": "eval",
+                "title": "Training",
+                "content": "Training\nThe workshop starts at noon in the cedar room.",
+                "pos": 9
+              },
+              {
+                "statement": "You should bring a laptop and headphones.",
+                "quote": "Bring a laptop and headphones for the workshop.",
+                "doc": "11",
+                "version": "1",
+                "folder": "eval",
+                "title": "Workshop supplies",
+                "content": "Workshop supplies\nBring a laptop and headphones for the workshop.",
+                "pos": 18
+              }
+            ]
+          }
+        },
+        {
+          "q": "Who receives expense receipts?",
+          "firstMs": 1291.7727500000037,
+          "peakRss": 6698696704,
+          "totalMs": 1695.5631670000002,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Alice receives expense receipts.",
+                "quote": "Send receipts to Alice within five days.",
+                "doc": "12",
+                "version": "1",
+                "folder": "eval",
+                "title": "Travel expenses",
+                "content": "Travel expenses\nSend receipts to Alice within five days.",
+                "pos": 16
+              }
+            ]
+          }
+        },
+        {
+          "q": "Who signs off on releases?",
+          "firstMs": 1283.017832999998,
+          "peakRss": 6703529984,
+          "totalMs": 1739.9667499999996,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Release builds require approval from the team lead.",
+                "quote": "Release builds require approval from the team lead.",
+                "doc": "13",
+                "version": "1",
+                "folder": "eval",
+                "title": "Deployment",
+                "content": "Deployment\nRelease builds require approval from the team lead.",
+                "pos": 11
+              }
+            ]
+          }
+        },
+        {
+          "q": "What is the Wi-Fi password?",
+          "firstMs": null,
+          "peakRss": 0,
+          "totalMs": 0.014374999998835847,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "empty"
+          }
+        },
+        {
+          "q": "Kiedy podlewać pomidory?",
+          "firstMs": 1375.3759999999966,
+          "peakRss": 6702006272,
+          "totalMs": 2854.1543749999983,
+          "correctSources": true,
+          "correctAnswer": false,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Podlewać pomidory wczesnym rano.",
+                "quote": "Water the tomatoes at sunrise.",
+                "doc": "14",
+                "version": "1",
+                "folder": "eval",
+                "title": "Garden",
+                "content": "Garden\nWater the tomatoes at sunrise.",
+                "pos": 7
+              }
+            ]
+          }
+        },
+        {
+          "q": "Ile minut piec chleb?",
+          "firstMs": 1327.2450000000026,
+          "peakRss": 6677004288,
+          "totalMs": 1819.9274579999983,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "The sourdough loaf bakes for forty minutes.",
+                "quote": "The sourdough loaf bakes for forty minutes.",
+                "doc": "15",
+                "version": "1",
+                "folder": "eval",
+                "title": "Kitchen",
+                "content": "Kitchen\nThe sourdough loaf bakes for forty minutes.",
+                "pos": 8
+              }
+            ]
+          }
+        },
+        {
+          "q": "How much can we spend on transportation?",
+          "firstMs": 1401.1105839999946,
+          "peakRss": 6694879232,
+          "totalMs": 3009.7815839999967,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "The maximum amount that can be spent on transportation is 600 złoty.",
+                "quote": "Limit wydatków na transport to 600 złotych.",
+                "doc": "16",
+                "version": "1",
+                "folder": "eval",
+                "title": "Budżet",
+                "content": "Budżet\nLimit wydatków na transport to 600 złotych.",
+                "pos": 7
+              }
+            ]
+          }
+        },
+        {
+          "q": "Which trail leads to the mountain hut?",
+          "firstMs": 1338.4133329999968,
+          "peakRss": 6697943040,
+          "totalMs": 1822.3829579999947,
+          "correctSources": true,
+          "correctAnswer": false,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "The green trail leads to the mountain hut.",
+                "quote": "Do schroniska prowadzi zielony szlak.",
+                "doc": "17",
+                "version": "1",
+                "folder": "eval",
+                "title": "Szlak",
+                "content": "Szlak\nDo schroniska prowadzi zielony szlak.",
+                "pos": 6
+              }
+            ]
+          }
+        }
+      ],
+      "file": "Qwen3-8B-Q4_K_M.gguf"
+    },
+    {
+      "id": "Qwen3-14B-Q4_K_M",
+      "sha": "500a8806e85ee9c83f3ae08420295592451379b4f8cf2d0f41c15dffeb6b81f0",
+      "rows": [
+        {
+          "q": "Jak często robimy backup bazy?",
+          "firstMs": 1923.1649580000012,
+          "peakRss": 10786324480,
+          "totalMs": 2982.02175,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Kopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+                "quote": "Kopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+                "doc": "0",
+                "version": "1",
+                "folder": "eval",
+                "title": "Archiwum",
+                "content": "Archiwum\nKopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+                "pos": 9
+              }
+            ]
+          }
+        },
+        {
+          "q": "Kiedy powstaje kopia i kto testuje odzyskanie danych?",
+          "firstMs": 1833.6822919999977,
+          "peakRss": 10814357504,
+          "totalMs": 4530.378708999997,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Kopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+                "quote": "Kopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+                "doc": "0",
+                "version": "1",
+                "folder": "eval",
+                "title": "Archiwum",
+                "content": "Archiwum\nKopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+                "pos": 9
+              },
+              {
+                "statement": "Odtwarzanie danych z kopii sprawdza Marta w piątki.",
+                "quote": "Odtwarzanie danych z kopii sprawdza Marta w piątki.",
+                "doc": "1",
+                "version": "1",
+                "folder": "eval",
+                "title": "Awaria",
+                "content": "Awaria\nOdtwarzanie danych z kopii sprawdza Marta w piątki.",
+                "pos": 7
+              }
+            ]
+          }
+        },
+        {
+          "q": "O której jedziemy do Gdańska i gdzie odebrać klucze do mieszkania?",
+          "firstMs": 2087.512874999993,
+          "peakRss": 10814668800,
+          "totalMs": 5600.655540999993,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Pociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+                "quote": "Pociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+                "doc": "2",
+                "version": "1",
+                "folder": "eval",
+                "title": "Wyjazd",
+                "content": "Wyjazd\nPociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+                "pos": 7
+              },
+              {
+                "statement": "Klucze do apartamentu w Gdańsku odbierzemy w kawiarni Mewa.",
+                "quote": "Klucze do apartamentu w Gdańsku odbierzemy w kawiarni Mewa.",
+                "doc": "3",
+                "version": "1",
+                "folder": "eval",
+                "title": "Nocleg",
+                "content": "Nocleg\nKlucze do apartamentu w Gdańsku odbierzemy w kawiarni Mewa.",
+                "pos": 7
+              }
+            ]
+          }
+        },
+        {
+          "q": "Ile wody potrzeba do chleba?",
+          "firstMs": 1738.40054100001,
+          "peakRss": 10815455232,
+          "totalMs": 2853.2153749999998,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Do chleba potrzeba 350 ml wody.",
+                "quote": "Do chleba dodaję 100 gramów zakwasu i 350 ml wody.",
+                "doc": "4",
+                "version": "1",
+                "folder": "eval",
+                "title": "Zakwas",
+                "content": "Zakwas\nDo chleba dodaję 100 gramów zakwasu i 350 ml wody.",
+                "pos": 7
+              }
+            ]
+          }
+        },
+        {
+          "q": "Dlaczego mięta potrzebuje własnej doniczki?",
+          "firstMs": 1724.1471670000028,
+          "peakRss": 10784653312,
+          "totalMs": 3162.498541000008,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Mięta potrzebuje własnej doniczki, ponieważ zagłusza inne zioła.",
+                "quote": "Miętę sadzimy osobno, bo zagłusza inne zioła.",
+                "doc": "5",
+                "version": "1",
+                "folder": "eval",
+                "title": "Balkon",
+                "content": "Balkon\nMiętę sadzimy osobno, bo zagłusza inne zioła.",
+                "pos": 7
+              }
+            ]
+          }
+        },
+        {
+          "q": "Co przebiło koło roweru?",
+          "firstMs": 1729.2222080000065,
+          "peakRss": 10781556736,
+          "totalMs": 2773.6772079999937,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Gwóźdź przebił koło roweru.",
+                "quote": "W tylnej oponie tkwił gwóźdź. Dętkę wymienił Adam.",
+                "doc": "6",
+                "version": "1",
+                "folder": "eval",
+                "title": "Rower",
+                "content": "Rower\nW tylnej oponie tkwił gwóźdź. Dętkę wymienił Adam.",
+                "pos": 6
+              }
+            ]
+          }
+        },
+        {
+          "q": "Na kiedy przełożono przegląd projektu?",
+          "firstMs": 1736.9024579999968,
+          "peakRss": 10805723136,
+          "totalMs": 3147.281084000002,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Przegląd projektu przesunięto ze środy na poniedziałek.",
+                "quote": "Przegląd projektu przesunięto ze środy na poniedziałek.",
+                "doc": "7",
+                "version": "1",
+                "folder": "eval",
+                "title": "Spotkanie",
+                "content": "Spotkanie\nPrzegląd projektu przesunięto ze środy na poniedziałek.",
+                "pos": 10
+              }
+            ]
+          }
+        },
+        {
+          "q": "Gdzie zwrócić książki?",
+          "firstMs": 1821.747332999992,
+          "peakRss": 10781868032,
+          "totalMs": 3336.058250000002,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Książki oddajemy do wrzutni przy bocznym wejściu.",
+                "quote": "Książki oddajemy do wrzutni przy bocznym wejściu.",
+                "doc": "8",
+                "version": "1",
+                "folder": "eval",
+                "title": "Biblioteka",
+                "content": "Biblioteka\nKsiążki oddajemy do wrzutni przy bocznym wejściu.",
+                "pos": 11
+              }
+            ]
+          }
+        },
+        {
+          "q": "Co spakować na basen?",
+          "firstMs": 1818.9049579999992,
+          "peakRss": 10812129280,
+          "totalMs": 2938.1966669999965,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Na basen trzeba zabrać czepek.",
+                "quote": "Na zajęcia z pływania trzeba zabrać czepek.",
+                "doc": "9",
+                "version": "1",
+                "folder": "eval",
+                "title": "Basen",
+                "content": "Basen\nNa zajęcia z pływania trzeba zabrać czepek.",
+                "pos": 6
+              }
+            ]
+          }
+        },
+        {
+          "q": "Z którego peronu rusza pociąg?",
+          "firstMs": 1751.6814579999918,
+          "peakRss": 10810015744,
+          "totalMs": 2989.989791999993,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Pociąg do Gdańska rusza z peronu czwartego.",
+                "quote": "Pociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+                "doc": "2",
+                "version": "1",
+                "folder": "eval",
+                "title": "Wyjazd",
+                "content": "Wyjazd\nPociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+                "pos": 7
+              }
+            ]
+          }
+        },
+        {
+          "q": "Kto naprawił rower?",
+          "firstMs": 1737.292082999993,
+          "peakRss": 10814357504,
+          "totalMs": 2414.402291999999,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Adam naprawił rower.",
+                "quote": "W tylnej oponie tkwił gwóźdź. Dętkę wymienił Adam.",
+                "doc": "6",
+                "version": "1",
+                "folder": "eval",
+                "title": "Rower",
+                "content": "Rower\nW tylnej oponie tkwił gwóźdź. Dętkę wymienił Adam.",
+                "pos": 6
+              }
+            ]
+          }
+        },
+        {
+          "q": "Jaki jest numer lotu do Tokio?",
+          "firstMs": null,
+          "peakRss": 0,
+          "totalMs": 0.019083000006503426,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "empty"
+          }
+        },
+        {
+          "q": "When does the workshop begin and what equipment should I bring?",
+          "firstMs": 1826.2131669999944,
+          "peakRss": 10786275328,
+          "totalMs": 3477.3604579999956,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "The workshop begins at noon.",
+                "quote": "The workshop starts at noon in the cedar room.",
+                "doc": "10",
+                "version": "1",
+                "folder": "eval",
+                "title": "Training",
+                "content": "Training\nThe workshop starts at noon in the cedar room.",
+                "pos": 9
+              },
+              {
+                "statement": "You should bring a laptop and headphones.",
+                "quote": "Bring a laptop and headphones for the workshop.",
+                "doc": "11",
+                "version": "1",
+                "folder": "eval",
+                "title": "Workshop supplies",
+                "content": "Workshop supplies\nBring a laptop and headphones for the workshop.",
+                "pos": 18
+              }
+            ]
+          }
+        },
+        {
+          "q": "Who receives expense receipts?",
+          "firstMs": 1636.530832999997,
+          "peakRss": 10807787520,
+          "totalMs": 2287.09825000001,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Alice receives expense receipts.",
+                "quote": "Send receipts to Alice within five days.",
+                "doc": "12",
+                "version": "1",
+                "folder": "eval",
+                "title": "Travel expenses",
+                "content": "Travel expenses\nSend receipts to Alice within five days.",
+                "pos": 16
+              }
+            ]
+          }
+        },
+        {
+          "q": "Who signs off on releases?",
+          "firstMs": 1625.9333749999932,
+          "peakRss": 10784800768,
+          "totalMs": 2328.605334000007,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "The team lead signs off on releases.",
+                "quote": "Release builds require approval from the team lead.",
+                "doc": "13",
+                "version": "1",
+                "folder": "eval",
+                "title": "Deployment",
+                "content": "Deployment\nRelease builds require approval from the team lead.",
+                "pos": 11
+              }
+            ]
+          }
+        },
+        {
+          "q": "What is the Wi-Fi password?",
+          "firstMs": null,
+          "peakRss": 0,
+          "totalMs": 0.018207999994046986,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "empty"
+          }
+        },
+        {
+          "q": "Kiedy podlewać pomidory?",
+          "firstMs": 1743.0535830000008,
+          "peakRss": 10786652160,
+          "totalMs": 2848.5192499999976,
+          "correctSources": true,
+          "correctAnswer": false,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Podlewać pomidory w porze rannego świtu.",
+                "quote": "Water the tomatoes at sunrise.",
+                "doc": "14",
+                "version": "1",
+                "folder": "eval",
+                "title": "Garden",
+                "content": "Garden\nWater the tomatoes at sunrise.",
+                "pos": 7
+              }
+            ]
+          }
+        },
+        {
+          "q": "Ile minut piec chleb?",
+          "firstMs": 1745.5249590000021,
+          "peakRss": 10778820608,
+          "totalMs": 2730.624291999993,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "The sourdough loaf bakes for forty minutes.",
+                "quote": "The sourdough loaf bakes for forty minutes.",
+                "doc": "15",
+                "version": "1",
+                "folder": "eval",
+                "title": "Kitchen",
+                "content": "Kitchen\nThe sourdough loaf bakes for forty minutes.",
+                "pos": 8
+              }
+            ]
+          }
+        },
+        {
+          "q": "How much can we spend on transportation?",
+          "firstMs": 1820.8241249999992,
+          "peakRss": 10808672256,
+          "totalMs": 3043.925207999986,
+          "correctSources": true,
+          "correctAnswer": true,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Limit wydatków na transport to 600 złotych.",
+                "quote": "Limit wydatków na transport to 600 złotych.",
+                "doc": "16",
+                "version": "1",
+                "folder": "eval",
+                "title": "Budżet",
+                "content": "Budżet\nLimit wydatków na transport to 600 złotych.",
+                "pos": 7
+              }
+            ]
+          }
+        },
+        {
+          "q": "Which trail leads to the mountain hut?",
+          "firstMs": 1727.581250000003,
+          "peakRss": 10809163776,
+          "totalMs": 2518.7346249999973,
+          "correctSources": true,
+          "correctAnswer": false,
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "The green trail leads to the mountain hut.",
+                "quote": "Do schroniska prowadzi zielony szlak.",
+                "doc": "17",
+                "version": "1",
+                "folder": "eval",
+                "title": "Szlak",
+                "content": "Szlak\nDo schroniska prowadzi zielony szlak.",
+                "pos": 6
+              }
+            ]
+          }
+        }
+      ],
+      "file": "Qwen3-14B-Q4_K_M.gguf"
+    }
+  ]
+}

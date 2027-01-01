@@ -1,0 +1,2706 @@
+{
+  "library": "synthetic-v1",
+  "corpus": [
+    "Archiwum\nKopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+    "Awaria\nOdtwarzanie danych z kopii sprawdza Marta w piątki.",
+    "Wyjazd\nPociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+    "Nocleg\nKlucze do apartamentu w Gdańsku odbierzemy w kawiarni Mewa.",
+    "Zakwas\nDo chleba dodaję 100 gramów zakwasu i 350 ml wody.",
+    "Balkon\nMiętę sadzimy osobno, bo zagłusza inne zioła.",
+    "Rower\nW tylnej oponie tkwił gwóźdź. Dętkę wymienił Adam.",
+    "Spotkanie\nPrzegląd projektu przesunięto ze środy na poniedziałek.",
+    "Biblioteka\nKsiążki oddajemy do wrzutni przy bocznym wejściu.",
+    "Basen\nNa zajęcia z pływania trzeba zabrać czepek.",
+    "Training\nThe workshop starts at noon in the cedar room.",
+    "Workshop supplies\nBring a laptop and headphones for the workshop.",
+    "Travel expenses\nSend receipts to Alice within five days.",
+    "Deployment\nRelease builds require approval from the team lead.",
+    "Garden\nWater the tomatoes at sunrise.",
+    "Kitchen\nThe sourdough loaf bakes for forty minutes.",
+    "Budżet\nLimit wydatków na transport to 600 złotych.",
+    "Szlak\nDo schroniska prowadzi zielony szlak.",
+    "Dom\nZapasowe klucze leżą w garażu.",
+    "Office\nThe printer needs a new ink cartridge.",
+    "Sklep\nNa zakupy zabierz torbę i listę.",
+    "Serwis\nW aucie wymieniono przednie opony.",
+    "Ogród\nSadzonki malin odbieramy w maju.",
+    "Transport\nAutobus na lotnisko kursuje raz na godzinę."
+  ],
+  "report": [
+    {
+      "summary": {
+        "mode": "text",
+        "questions": 18,
+        "hit1": 10,
+        "hit5": 11,
+        "recall5": 0.6111111111111112,
+        "mrr": 0.5833333333333334,
+        "meanMs": 0.31885420000005527,
+        "errors": 0
+      },
+      "rows": [
+        {
+          "q": "Jak często robimy backup bazy?",
+          "expected": [
+            {
+              "doc": "0",
+              "version": "1",
+              "start": 9,
+              "end": 66
+            }
+          ],
+          "hits": [
+            [
+              "0",
+              0,
+              null
+            ]
+          ],
+          "missing": [],
+          "ms": 1.3642079999999623,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "Kiedy powstaje kopia i kto testuje odzyskanie danych?",
+          "expected": [
+            {
+              "doc": "0",
+              "version": "1",
+              "start": 9,
+              "end": 66
+            },
+            {
+              "doc": "1",
+              "version": "1",
+              "start": 7,
+              "end": 58
+            }
+          ],
+          "hits": [
+            [
+              "0",
+              0,
+              null
+            ],
+            [
+              "1",
+              0,
+              null
+            ]
+          ],
+          "missing": [],
+          "ms": 0.4268329999999878,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "O której jedziemy do Gdańska i gdzie odebrać klucze do mieszkania?",
+          "expected": [
+            {
+              "doc": "2",
+              "version": "1",
+              "start": 7,
+              "end": 60
+            },
+            {
+              "doc": "3",
+              "version": "1",
+              "start": 7,
+              "end": 66
+            }
+          ],
+          "hits": [
+            [
+              "18",
+              0,
+              null
+            ],
+            [
+              "2",
+              0,
+              null
+            ],
+            [
+              "3",
+              0,
+              null
+            ]
+          ],
+          "missing": [],
+          "ms": 0.41166700000030687,
+          "error": null,
+          "hit1": 0,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 0.5
+        },
+        {
+          "q": "Ile wody potrzeba do chleba?",
+          "expected": [
+            {
+              "doc": "4",
+              "version": "1",
+              "start": 7,
+              "end": 57
+            }
+          ],
+          "hits": [
+            [
+              "4",
+              0,
+              null
+            ]
+          ],
+          "missing": [],
+          "ms": 0.29991599999993923,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "Dlaczego mięta potrzebuje własnej doniczki?",
+          "expected": [
+            {
+              "doc": "5",
+              "version": "1",
+              "start": 7,
+              "end": 52
+            }
+          ],
+          "hits": [],
+          "missing": [
+            {
+              "doc": "5",
+              "version": "1",
+              "start": 7,
+              "end": 52
+            }
+          ],
+          "ms": 0.2852499999999054,
+          "error": null,
+          "hit1": 0,
+          "hit5": 0,
+          "recall5": 0,
+          "rr": 0
+        },
+        {
+          "q": "Co przebiło koło roweru?",
+          "expected": [
+            {
+              "doc": "6",
+              "version": "1",
+              "start": 6,
+              "end": 56
+            }
+          ],
+          "hits": [],
+          "missing": [
+            {
+              "doc": "6",
+              "version": "1",
+              "start": 6,
+              "end": 56
+            }
+          ],
+          "ms": 0.28670899999997346,
+          "error": null,
+          "hit1": 0,
+          "hit5": 0,
+          "recall5": 0,
+          "rr": 0
+        },
+        {
+          "q": "Na kiedy przełożono przegląd projektu?",
+          "expected": [
+            {
+              "doc": "7",
+              "version": "1",
+              "start": 10,
+              "end": 65
+            }
+          ],
+          "hits": [
+            [
+              "7",
+              0,
+              null
+            ]
+          ],
+          "missing": [],
+          "ms": 0.27799999999979264,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "Gdzie zwrócić książki?",
+          "expected": [
+            {
+              "doc": "8",
+              "version": "1",
+              "start": 11,
+              "end": 60
+            }
+          ],
+          "hits": [
+            [
+              "8",
+              0,
+              null
+            ]
+          ],
+          "missing": [],
+          "ms": 0.2456250000000182,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "Co spakować na basen?",
+          "expected": [
+            {
+              "doc": "9",
+              "version": "1",
+              "start": 6,
+              "end": 49
+            }
+          ],
+          "hits": [
+            [
+              "9",
+              0,
+              null
+            ]
+          ],
+          "missing": [],
+          "ms": 0.2716249999998581,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "Z którego peronu rusza pociąg?",
+          "expected": [
+            {
+              "doc": "2",
+              "version": "1",
+              "start": 7,
+              "end": 60
+            }
+          ],
+          "hits": [
+            [
+              "2",
+              0,
+              null
+            ]
+          ],
+          "missing": [],
+          "ms": 0.24804100000028484,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "Kto naprawił rower?",
+          "expected": [
+            {
+              "doc": "6",
+              "version": "1",
+              "start": 6,
+              "end": 56
+            }
+          ],
+          "hits": [
+            [
+              "6",
+              0,
+              null
+            ]
+          ],
+          "missing": [],
+          "ms": 0.2455840000002354,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "Jaki jest numer lotu do Tokio?",
+          "expected": [],
+          "hits": [],
+          "missing": [],
+          "ms": 0.20670800000016243,
+          "error": null,
+          "hit1": 0,
+          "hit5": 0,
+          "recall5": null,
+          "rr": 0
+        },
+        {
+          "q": "When does the workshop begin and what equipment should I bring?",
+          "expected": [
+            {
+              "doc": "10",
+              "version": "1",
+              "start": 9,
+              "end": 55
+            },
+            {
+              "doc": "11",
+              "version": "1",
+              "start": 18,
+              "end": 65
+            }
+          ],
+          "hits": [
+            [
+              "11",
+              0,
+              null
+            ],
+            [
+              "10",
+              0,
+              null
+            ]
+          ],
+          "missing": [],
+          "ms": 0.25787499999978536,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "Who receives expense receipts?",
+          "expected": [
+            {
+              "doc": "12",
+              "version": "1",
+              "start": 16,
+              "end": 56
+            }
+          ],
+          "hits": [
+            [
+              "12",
+              0,
+              null
+            ]
+          ],
+          "missing": [],
+          "ms": 0.22266700000000128,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "Who signs off on releases?",
+          "expected": [
+            {
+              "doc": "13",
+              "version": "1",
+              "start": 11,
+              "end": 62
+            }
+          ],
+          "hits": [],
+          "missing": [
+            {
+              "doc": "13",
+              "version": "1",
+              "start": 11,
+              "end": 62
+            }
+          ],
+          "ms": 0.20287500000040382,
+          "error": null,
+          "hit1": 0,
+          "hit5": 0,
+          "recall5": 0,
+          "rr": 0
+        },
+        {
+          "q": "What is the Wi-Fi password?",
+          "expected": [],
+          "hits": [],
+          "missing": [],
+          "ms": 0.1932090000000244,
+          "error": null,
+          "hit1": 0,
+          "hit5": 0,
+          "recall5": null,
+          "rr": 0
+        },
+        {
+          "q": "Kiedy podlewać pomidory?",
+          "expected": [
+            {
+              "doc": "14",
+              "version": "1",
+              "start": 7,
+              "end": 37
+            }
+          ],
+          "hits": [],
+          "missing": [
+            {
+              "doc": "14",
+              "version": "1",
+              "start": 7,
+              "end": 37
+            }
+          ],
+          "ms": 0.21845799999982773,
+          "error": null,
+          "hit1": 0,
+          "hit5": 0,
+          "recall5": 0,
+          "rr": 0
+        },
+        {
+          "q": "Ile minut piec chleb?",
+          "expected": [
+            {
+              "doc": "15",
+              "version": "1",
+              "start": 8,
+              "end": 51
+            }
+          ],
+          "hits": [],
+          "missing": [
+            {
+              "doc": "15",
+              "version": "1",
+              "start": 8,
+              "end": 51
+            }
+          ],
+          "ms": 0.24750000000040018,
+          "error": null,
+          "hit1": 0,
+          "hit5": 0,
+          "recall5": 0,
+          "rr": 0
+        },
+        {
+          "q": "How much can we spend on transportation?",
+          "expected": [
+            {
+              "doc": "16",
+              "version": "1",
+              "start": 7,
+              "end": 50
+            }
+          ],
+          "hits": [],
+          "missing": [
+            {
+              "doc": "16",
+              "version": "1",
+              "start": 7,
+              "end": 50
+            }
+          ],
+          "ms": 0.24804200000016863,
+          "error": null,
+          "hit1": 0,
+          "hit5": 0,
+          "recall5": 0,
+          "rr": 0
+        },
+        {
+          "q": "Which trail leads to the mountain hut?",
+          "expected": [
+            {
+              "doc": "17",
+              "version": "1",
+              "start": 6,
+              "end": 43
+            }
+          ],
+          "hits": [],
+          "missing": [
+            {
+              "doc": "17",
+              "version": "1",
+              "start": 6,
+              "end": 43
+            }
+          ],
+          "ms": 0.21629200000006676,
+          "error": null,
+          "hit1": 0,
+          "hit5": 0,
+          "recall5": 0,
+          "rr": 0
+        }
+      ]
+    },
+    {
+      "summary": {
+        "mode": "vector",
+        "questions": 18,
+        "hit1": 18,
+        "hit5": 18,
+        "recall5": 1,
+        "mrr": 1,
+        "meanMs": 9.937897899999985,
+        "errors": 0
+      },
+      "rows": [
+        {
+          "q": "Jak często robimy backup bazy?",
+          "expected": [
+            {
+              "doc": "0",
+              "version": "1",
+              "start": 9,
+              "end": 66
+            }
+          ],
+          "hits": [
+            [
+              "0",
+              0,
+              0.6581104586256143
+            ],
+            [
+              "13",
+              0,
+              0.45978095648062034
+            ],
+            [
+              "1",
+              0,
+              0.45339787802068743
+            ],
+            [
+              "22",
+              0,
+              0.3915873870111807
+            ],
+            [
+              "18",
+              0,
+              0.3842436762291813
+            ]
+          ],
+          "missing": [],
+          "ms": 10.529790999999932,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "Kiedy powstaje kopia i kto testuje odzyskanie danych?",
+          "expected": [
+            {
+              "doc": "0",
+              "version": "1",
+              "start": 9,
+              "end": 66
+            },
+            {
+              "doc": "1",
+              "version": "1",
+              "start": 7,
+              "end": 58
+            }
+          ],
+          "hits": [
+            [
+              "0",
+              0,
+              0.6045292324616428
+            ],
+            [
+              "1",
+              0,
+              0.5843725057314388
+            ],
+            [
+              "13",
+              0,
+              0.46961314523416464
+            ],
+            [
+              "10",
+              0,
+              0.38738803229893737
+            ],
+            [
+              "22",
+              0,
+              0.38616191456119586
+            ]
+          ],
+          "missing": [],
+          "ms": 10.862958000000162,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "O której jedziemy do Gdańska i gdzie odebrać klucze do mieszkania?",
+          "expected": [
+            {
+              "doc": "2",
+              "version": "1",
+              "start": 7,
+              "end": 60
+            },
+            {
+              "doc": "3",
+              "version": "1",
+              "start": 7,
+              "end": 66
+            }
+          ],
+          "hits": [
+            [
+              "3",
+              0,
+              0.6903455215074692
+            ],
+            [
+              "2",
+              0,
+              0.5630412622641012
+            ],
+            [
+              "22",
+              0,
+              0.4696268439292941
+            ],
+            [
+              "18",
+              0,
+              0.4596323966980014
+            ],
+            [
+              "10",
+              0,
+              0.4242940978478026
+            ]
+          ],
+          "missing": [],
+          "ms": 14.421708000000308,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "Ile wody potrzeba do chleba?",
+          "expected": [
+            {
+              "doc": "4",
+              "version": "1",
+              "start": 7,
+              "end": 57
+            }
+          ],
+          "hits": [
+            [
+              "4",
+              0,
+              0.6711103324094715
+            ],
+            [
+              "15",
+              0,
+              0.45697454979939933
+            ],
+            [
+              "11",
+              0,
+              0.3963552235470781
+            ],
+            [
+              "9",
+              0,
+              0.3792732142102533
+            ],
+            [
+              "20",
+              0,
+              0.37470396976232223
+            ]
+          ],
+          "missing": [],
+          "ms": 10.084374999999909,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "Dlaczego mięta potrzebuje własnej doniczki?",
+          "expected": [
+            {
+              "doc": "5",
+              "version": "1",
+              "start": 7,
+              "end": 52
+            }
+          ],
+          "hits": [
+            [
+              "5",
+              0,
+              0.5323094129562416
+            ],
+            [
+              "14",
+              0,
+              0.3673666794677575
+            ],
+            [
+              "22",
+              0,
+              0.36146590113640087
+            ],
+            [
+              "13",
+              0,
+              0.35334877053804636
+            ],
+            [
+              "19",
+              0,
+              0.3441610131167767
+            ]
+          ],
+          "missing": [],
+          "ms": 10.004167000000052,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "Co przebiło koło roweru?",
+          "expected": [
+            {
+              "doc": "6",
+              "version": "1",
+              "start": 6,
+              "end": 56
+            }
+          ],
+          "hits": [
+            [
+              "6",
+              0,
+              0.547710245574742
+            ],
+            [
+              "21",
+              0,
+              0.42955570573278734
+            ],
+            [
+              "18",
+              0,
+              0.4020154955405588
+            ],
+            [
+              "8",
+              0,
+              0.3533454660589058
+            ],
+            [
+              "20",
+              0,
+              0.33378720291624187
+            ]
+          ],
+          "missing": [],
+          "ms": 9.737916999999925,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "Na kiedy przełożono przegląd projektu?",
+          "expected": [
+            {
+              "doc": "7",
+              "version": "1",
+              "start": 10,
+              "end": 65
+            }
+          ],
+          "hits": [
+            [
+              "7",
+              0,
+              0.704759737991087
+            ],
+            [
+              "13",
+              0,
+              0.44784480333328247
+            ],
+            [
+              "1",
+              0,
+              0.3868535276309708
+            ],
+            [
+              "22",
+              0,
+              0.3508610934532347
+            ],
+            [
+              "0",
+              0,
+              0.33134782314300537
+            ]
+          ],
+          "missing": [],
+          "ms": 9.723457999999937,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "Gdzie zwrócić książki?",
+          "expected": [
+            {
+              "doc": "8",
+              "version": "1",
+              "start": 11,
+              "end": 60
+            }
+          ],
+          "hits": [
+            [
+              "8",
+              0,
+              0.6044307586890103
+            ],
+            [
+              "20",
+              0,
+              0.455069065094007
+            ],
+            [
+              "12",
+              0,
+              0.4500922292416031
+            ],
+            [
+              "22",
+              0,
+              0.4249937877062754
+            ],
+            [
+              "18",
+              0,
+              0.41773745907918536
+            ]
+          ],
+          "missing": [],
+          "ms": 8.419167000000016,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "Co spakować na basen?",
+          "expected": [
+            {
+              "doc": "9",
+              "version": "1",
+              "start": 6,
+              "end": 49
+            }
+          ],
+          "hits": [
+            [
+              "9",
+              0,
+              0.615647646136238
+            ],
+            [
+              "20",
+              0,
+              0.5009899736630921
+            ],
+            [
+              "11",
+              0,
+              0.45611003041267395
+            ],
+            [
+              "16",
+              0,
+              0.38478753890769
+            ],
+            [
+              "22",
+              0,
+              0.36880844049504113
+            ]
+          ],
+          "missing": [],
+          "ms": 9.60525000000007,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "Z którego peronu rusza pociąg?",
+          "expected": [
+            {
+              "doc": "2",
+              "version": "1",
+              "start": 7,
+              "end": 60
+            }
+          ],
+          "hits": [
+            [
+              "2",
+              0,
+              0.5757551446106954
+            ],
+            [
+              "10",
+              0,
+              0.39784724738034916
+            ],
+            [
+              "6",
+              0,
+              0.3855232230140706
+            ],
+            [
+              "3",
+              0,
+              0.3658710878049056
+            ],
+            [
+              "21",
+              0,
+              0.36099328762252925
+            ]
+          ],
+          "missing": [],
+          "ms": 9.630499999999756,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "Kto naprawił rower?",
+          "expected": [
+            {
+              "doc": "6",
+              "version": "1",
+              "start": 6,
+              "end": 56
+            }
+          ],
+          "hits": [
+            [
+              "6",
+              0,
+              0.4739087224006686
+            ],
+            [
+              "21",
+              0,
+              0.3691432178020504
+            ],
+            [
+              "1",
+              0,
+              0.3429325120767216
+            ],
+            [
+              "10",
+              0,
+              0.31693244273678545
+            ],
+            [
+              "18",
+              0,
+              0.306513309478762
+            ]
+          ],
+          "missing": [],
+          "ms": 9.800416999999925,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "Jaki jest numer lotu do Tokio?",
+          "expected": [],
+          "hits": [
+            [
+              "23",
+              0,
+              0.3903440833091736
+            ],
+            [
+              "16",
+              0,
+              0.35633722359012165
+            ],
+            [
+              "2",
+              0,
+              0.35622079037304044
+            ],
+            [
+              "12",
+              0,
+              0.35219158841321463
+            ],
+            [
+              "3",
+              0,
+              0.3352085548390704
+            ]
+          ],
+          "missing": [],
+          "ms": 9.50879199999963,
+          "error": null,
+          "hit1": 0,
+          "hit5": 0,
+          "recall5": null,
+          "rr": 0
+        },
+        {
+          "q": "When does the workshop begin and what equipment should I bring?",
+          "expected": [
+            {
+              "doc": "10",
+              "version": "1",
+              "start": 9,
+              "end": 55
+            },
+            {
+              "doc": "11",
+              "version": "1",
+              "start": 18,
+              "end": 65
+            }
+          ],
+          "hits": [
+            [
+              "10",
+              0,
+              0.6990843386276735
+            ],
+            [
+              "11",
+              0,
+              0.6664702494880634
+            ],
+            [
+              "22",
+              0,
+              0.4413649238376254
+            ],
+            [
+              "20",
+              0,
+              0.4394004701674703
+            ],
+            [
+              "9",
+              0,
+              0.42245520754847954
+            ]
+          ],
+          "missing": [],
+          "ms": 10.314208000000235,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "Who receives expense receipts?",
+          "expected": [
+            {
+              "doc": "12",
+              "version": "1",
+              "start": 16,
+              "end": 56
+            }
+          ],
+          "hits": [
+            [
+              "12",
+              0,
+              0.6466469728911483
+            ],
+            [
+              "13",
+              0,
+              0.4195173584839562
+            ],
+            [
+              "16",
+              0,
+              0.4137157242643019
+            ],
+            [
+              "20",
+              0,
+              0.3983247037708053
+            ],
+            [
+              "1",
+              0,
+              0.39136150350593235
+            ]
+          ],
+          "missing": [],
+          "ms": 9.775125000000116,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "Who signs off on releases?",
+          "expected": [
+            {
+              "doc": "13",
+              "version": "1",
+              "start": 11,
+              "end": 62
+            }
+          ],
+          "hits": [
+            [
+              "13",
+              0,
+              0.6202817559242249
+            ],
+            [
+              "0",
+              0,
+              0.38492366671562195
+            ],
+            [
+              "1",
+              0,
+              0.3782522493079976
+            ],
+            [
+              "8",
+              0,
+              0.3725097401445956
+            ],
+            [
+              "19",
+              0,
+              0.3569198250770569
+            ]
+          ],
+          "missing": [],
+          "ms": 8.843332999999802,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "What is the Wi-Fi password?",
+          "expected": [],
+          "hits": [
+            [
+              "18",
+              0,
+              0.39608043432236006
+            ],
+            [
+              "0",
+              0,
+              0.3807068240221254
+            ],
+            [
+              "10",
+              0,
+              0.32955432005745466
+            ],
+            [
+              "3",
+              0,
+              0.32853454437234264
+            ],
+            [
+              "1",
+              0,
+              0.32372464764938935
+            ]
+          ],
+          "missing": [],
+          "ms": 9.39166699999987,
+          "error": null,
+          "hit1": 0,
+          "hit5": 0,
+          "recall5": null,
+          "rr": 0
+        },
+        {
+          "q": "Kiedy podlewać pomidory?",
+          "expected": [
+            {
+              "doc": "14",
+              "version": "1",
+              "start": 7,
+              "end": 37
+            }
+          ],
+          "hits": [
+            [
+              "14",
+              0,
+              0.5430373004719415
+            ],
+            [
+              "22",
+              0,
+              0.4487947432031776
+            ],
+            [
+              "5",
+              0,
+              0.37660721718202006
+            ],
+            [
+              "13",
+              0,
+              0.35992933630101176
+            ],
+            [
+              "4",
+              0,
+              0.35304519886586716
+            ]
+          ],
+          "missing": [],
+          "ms": 9.072500000000218,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "Ile minut piec chleb?",
+          "expected": [
+            {
+              "doc": "15",
+              "version": "1",
+              "start": 8,
+              "end": 51
+            }
+          ],
+          "hits": [
+            [
+              "15",
+              0,
+              0.5603459811416863
+            ],
+            [
+              "4",
+              0,
+              0.502088487397252
+            ],
+            [
+              "12",
+              0,
+              0.3577595481585918
+            ],
+            [
+              "10",
+              0,
+              0.3544465092154494
+            ],
+            [
+              "11",
+              0,
+              0.34327485223262677
+            ]
+          ],
+          "missing": [],
+          "ms": 9.78491699999995,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "How much can we spend on transportation?",
+          "expected": [
+            {
+              "doc": "16",
+              "version": "1",
+              "start": 7,
+              "end": 50
+            }
+          ],
+          "hits": [
+            [
+              "16",
+              0,
+              0.7040275158898854
+            ],
+            [
+              "23",
+              0,
+              0.47200709915076833
+            ],
+            [
+              "12",
+              0,
+              0.46027034757910823
+            ],
+            [
+              "21",
+              0,
+              0.37721530334858877
+            ],
+            [
+              "2",
+              0,
+              0.37205474876378564
+            ]
+          ],
+          "missing": [],
+          "ms": 9.534999999999854,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "q": "Which trail leads to the mountain hut?",
+          "expected": [
+            {
+              "doc": "17",
+              "version": "1",
+              "start": 6,
+              "end": 43
+            }
+          ],
+          "hits": [
+            [
+              "17",
+              0,
+              0.48547339525978184
+            ],
+            [
+              "10",
+              0,
+              0.3808260844168462
+            ],
+            [
+              "22",
+              0,
+              0.35898850208589994
+            ],
+            [
+              "18",
+              0,
+              0.35875044114885657
+            ],
+            [
+              "13",
+              0,
+              0.3543774659183687
+            ]
+          ],
+          "missing": [],
+          "ms": 9.71270800000002,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        }
+      ]
+    },
+    {
+      "summary": {
+        "mode": "hybrid",
+        "questions": 18,
+        "hit1": 18,
+        "hit5": 18,
+        "recall5": 1,
+        "mrr": 1,
+        "meanMs": 21.491129150000052,
+        "errors": 0
+      },
+      "rows": [
+        {
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Kopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+                "quote": "Kopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+                "doc": "0",
+                "version": "1",
+                "folder": "eval",
+                "title": "Archiwum",
+                "content": "Archiwum\nKopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+                "pos": 9
+              }
+            ]
+          },
+          "q": "Jak często robimy backup bazy?",
+          "expected": [
+            {
+              "doc": "0",
+              "version": "1",
+              "start": 9,
+              "end": 66
+            }
+          ],
+          "hits": [
+            [
+              "0",
+              0,
+              0.6581104586256143
+            ],
+            [
+              "13",
+              0,
+              0.45978095648062034
+            ],
+            [
+              "1",
+              0,
+              0.45339787802068743
+            ],
+            [
+              "22",
+              0,
+              0.3915873870111807
+            ],
+            [
+              "18",
+              0,
+              0.3842436762291813
+            ]
+          ],
+          "missing": [],
+          "ms": 10.115332999999737,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Kopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+                "quote": "Kopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+                "doc": "0",
+                "version": "1",
+                "folder": "eval",
+                "title": "Archiwum",
+                "content": "Archiwum\nKopia zapasowa bazy powstaje codziennie o drugiej w nocy.",
+                "pos": 9
+              },
+              {
+                "statement": "Odtwarzanie danych z kopii sprawdza Marta w piątki.",
+                "quote": "Odtwarzanie danych z kopii sprawdza Marta w piątki.",
+                "doc": "1",
+                "version": "1",
+                "folder": "eval",
+                "title": "Awaria",
+                "content": "Awaria\nOdtwarzanie danych z kopii sprawdza Marta w piątki.",
+                "pos": 7
+              }
+            ]
+          },
+          "q": "Kiedy powstaje kopia i kto testuje odzyskanie danych?",
+          "expected": [
+            {
+              "doc": "0",
+              "version": "1",
+              "start": 9,
+              "end": 66
+            },
+            {
+              "doc": "1",
+              "version": "1",
+              "start": 7,
+              "end": 58
+            }
+          ],
+          "hits": [
+            [
+              "0",
+              0,
+              0.6045292324616428
+            ],
+            [
+              "1",
+              0,
+              0.5843725057314388
+            ],
+            [
+              "13",
+              0,
+              0.46961314523416464
+            ],
+            [
+              "10",
+              0,
+              0.38738803229893737
+            ],
+            [
+              "22",
+              0,
+              0.38616191456119586
+            ]
+          ],
+          "missing": [],
+          "ms": 29.58404100000007,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Klucze do apartamentu w Gdańsku odbierzemy w kawiarni Mewa.",
+                "quote": "Klucze do apartamentu w Gdańsku odbierzemy w kawiarni Mewa.",
+                "doc": "3",
+                "version": "1",
+                "folder": "eval",
+                "title": "Nocleg",
+                "content": "Nocleg\nKlucze do apartamentu w Gdańsku odbierzemy w kawiarni Mewa.",
+                "pos": 7
+              },
+              {
+                "statement": "Pociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+                "quote": "Pociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+                "doc": "2",
+                "version": "1",
+                "folder": "eval",
+                "title": "Wyjazd",
+                "content": "Wyjazd\nPociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+                "pos": 7
+              }
+            ]
+          },
+          "q": "O której jedziemy do Gdańska i gdzie odebrać klucze do mieszkania?",
+          "expected": [
+            {
+              "doc": "2",
+              "version": "1",
+              "start": 7,
+              "end": 60
+            },
+            {
+              "doc": "3",
+              "version": "1",
+              "start": 7,
+              "end": 66
+            }
+          ],
+          "hits": [
+            [
+              "3",
+              0,
+              0.6903455215074692
+            ],
+            [
+              "2",
+              0,
+              0.5630412622641012
+            ],
+            [
+              "18",
+              0,
+              0.4596323966980014
+            ],
+            [
+              "22",
+              0,
+              0.4696268439292941
+            ],
+            [
+              "10",
+              0,
+              0.4242940978478026
+            ]
+          ],
+          "missing": [],
+          "ms": 29.95287499999995,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "100 gramów zakwasu i 350 ml wody.",
+                "quote": "Do chleba dodaję 100 gramów zakwasu i 350 ml wody.",
+                "doc": "4",
+                "version": "1",
+                "folder": "eval",
+                "title": "Zakwas",
+                "content": "Zakwas\nDo chleba dodaję 100 gramów zakwasu i 350 ml wody.",
+                "pos": 7
+              }
+            ]
+          },
+          "q": "Ile wody potrzeba do chleba?",
+          "expected": [
+            {
+              "doc": "4",
+              "version": "1",
+              "start": 7,
+              "end": 57
+            }
+          ],
+          "hits": [
+            [
+              "4",
+              0,
+              0.6711103324094715
+            ],
+            [
+              "15",
+              0,
+              0.45697454979939933
+            ],
+            [
+              "11",
+              0,
+              0.3963552235470781
+            ],
+            [
+              "9",
+              0,
+              0.3792732142102533
+            ],
+            [
+              "20",
+              0,
+              0.37470396976232223
+            ]
+          ],
+          "missing": [],
+          "ms": 25.818500000000313,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Miętę sadzimy osobno, bo zagłusza inne zioła.",
+                "quote": "Miętę sadzimy osobno, bo zagłusza inne zioła.",
+                "doc": "5",
+                "version": "1",
+                "folder": "eval",
+                "title": "Balkon",
+                "content": "Balkon\nMiętę sadzimy osobno, bo zagłusza inne zioła.",
+                "pos": 7
+              }
+            ]
+          },
+          "q": "Dlaczego mięta potrzebuje własnej doniczki?",
+          "expected": [
+            {
+              "doc": "5",
+              "version": "1",
+              "start": 7,
+              "end": 52
+            }
+          ],
+          "hits": [
+            [
+              "5",
+              0,
+              0.5323094129562416
+            ],
+            [
+              "14",
+              0,
+              0.3673666794677575
+            ],
+            [
+              "22",
+              0,
+              0.36146590113640087
+            ],
+            [
+              "13",
+              0,
+              0.35334877053804636
+            ],
+            [
+              "19",
+              0,
+              0.3441610131167767
+            ]
+          ],
+          "missing": [],
+          "ms": 28.159875000001193,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "W tylnej oponie tkwił gwóźdź. Dętkę wymienił Adam.",
+                "quote": "W tylnej oponie tkwił gwóźdź. Dętkę wymienił Adam.",
+                "doc": "6",
+                "version": "1",
+                "folder": "eval",
+                "title": "Rower",
+                "content": "Rower\nW tylnej oponie tkwił gwóźdź. Dętkę wymienił Adam.",
+                "pos": 6
+              }
+            ]
+          },
+          "q": "Co przebiło koło roweru?",
+          "expected": [
+            {
+              "doc": "6",
+              "version": "1",
+              "start": 6,
+              "end": 56
+            }
+          ],
+          "hits": [
+            [
+              "6",
+              0,
+              0.547710245574742
+            ],
+            [
+              "21",
+              0,
+              0.42955570573278734
+            ],
+            [
+              "18",
+              0,
+              0.4020154955405588
+            ],
+            [
+              "8",
+              0,
+              0.3533454660589058
+            ],
+            [
+              "20",
+              0,
+              0.33378720291624187
+            ]
+          ],
+          "missing": [],
+          "ms": 9.911042000001544,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Przegląd projektu przesunięto ze środy na poniedziałek.",
+                "quote": "Przegląd projektu przesunięto ze środy na poniedziałek.",
+                "doc": "7",
+                "version": "1",
+                "folder": "eval",
+                "title": "Spotkanie",
+                "content": "Spotkanie\nPrzegląd projektu przesunięto ze środy na poniedziałek.",
+                "pos": 10
+              }
+            ]
+          },
+          "q": "Na kiedy przełożono przegląd projektu?",
+          "expected": [
+            {
+              "doc": "7",
+              "version": "1",
+              "start": 10,
+              "end": 65
+            }
+          ],
+          "hits": [
+            [
+              "7",
+              0,
+              0.704759737991087
+            ],
+            [
+              "13",
+              0,
+              0.44784480333328247
+            ],
+            [
+              "1",
+              0,
+              0.3868535276309708
+            ],
+            [
+              "22",
+              0,
+              0.3508610934532347
+            ],
+            [
+              "0",
+              0,
+              0.33134782314300537
+            ]
+          ],
+          "missing": [],
+          "ms": 24.21624999999949,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Książki oddajemy do wrzutni przy bocznym wejściu.",
+                "quote": "Książki oddajemy do wrzutni przy bocznym wejściu.",
+                "doc": "8",
+                "version": "1",
+                "folder": "eval",
+                "title": "Biblioteka",
+                "content": "Biblioteka\nKsiążki oddajemy do wrzutni przy bocznym wejściu.",
+                "pos": 11
+              }
+            ]
+          },
+          "q": "Gdzie zwrócić książki?",
+          "expected": [
+            {
+              "doc": "8",
+              "version": "1",
+              "start": 11,
+              "end": 60
+            }
+          ],
+          "hits": [
+            [
+              "8",
+              0,
+              0.6044307586890103
+            ],
+            [
+              "20",
+              0,
+              0.455069065094007
+            ],
+            [
+              "12",
+              0,
+              0.4500922292416031
+            ],
+            [
+              "22",
+              0,
+              0.4249937877062754
+            ],
+            [
+              "18",
+              0,
+              0.41773745907918536
+            ]
+          ],
+          "missing": [],
+          "ms": 29.867333000000144,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Na zajęcia z pływania trzeba zabrać czepek.",
+                "quote": "Na zajęcia z pływania trzeba zabrać czepek.",
+                "doc": "9",
+                "version": "1",
+                "folder": "eval",
+                "title": "Basen",
+                "content": "Basen\nNa zajęcia z pływania trzeba zabrać czepek.",
+                "pos": 6
+              }
+            ]
+          },
+          "q": "Co spakować na basen?",
+          "expected": [
+            {
+              "doc": "9",
+              "version": "1",
+              "start": 6,
+              "end": 49
+            }
+          ],
+          "hits": [
+            [
+              "9",
+              0,
+              0.615647646136238
+            ],
+            [
+              "20",
+              0,
+              0.5009899736630921
+            ],
+            [
+              "11",
+              0,
+              0.45611003041267395
+            ],
+            [
+              "16",
+              0,
+              0.38478753890769
+            ],
+            [
+              "22",
+              0,
+              0.36880844049504113
+            ]
+          ],
+          "missing": [],
+          "ms": 9.96979199999987,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Pociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+                "quote": "Pociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+                "doc": "2",
+                "version": "1",
+                "folder": "eval",
+                "title": "Wyjazd",
+                "content": "Wyjazd\nPociąg do Gdańska odjeżdża o 8:15 z peronu czwartego.",
+                "pos": 7
+              }
+            ]
+          },
+          "q": "Z którego peronu rusza pociąg?",
+          "expected": [
+            {
+              "doc": "2",
+              "version": "1",
+              "start": 7,
+              "end": 60
+            }
+          ],
+          "hits": [
+            [
+              "2",
+              0,
+              0.5757551446106954
+            ],
+            [
+              "10",
+              0,
+              0.39784724738034916
+            ],
+            [
+              "6",
+              0,
+              0.3855232230140706
+            ],
+            [
+              "3",
+              0,
+              0.3658710878049056
+            ],
+            [
+              "21",
+              0,
+              0.36099328762252925
+            ]
+          ],
+          "missing": [],
+          "ms": 26.428665999999794,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "W tylnej oponie tkwił gwóźdź. Dętkę wymienił Adam.",
+                "quote": "W tylnej oponie tkwił gwóźdź. Dętkę wymienił Adam.",
+                "doc": "6",
+                "version": "1",
+                "folder": "eval",
+                "title": "Rower",
+                "content": "Rower\nW tylnej oponie tkwił gwóźdź. Dętkę wymienił Adam.",
+                "pos": 6
+              }
+            ]
+          },
+          "q": "Kto naprawił rower?",
+          "expected": [
+            {
+              "doc": "6",
+              "version": "1",
+              "start": 6,
+              "end": 56
+            }
+          ],
+          "hits": [
+            [
+              "6",
+              0,
+              0.4739087224006686
+            ],
+            [
+              "21",
+              0,
+              0.3691432178020504
+            ],
+            [
+              "1",
+              0,
+              0.3429325120767216
+            ],
+            [
+              "10",
+              0,
+              0.31693244273678545
+            ],
+            [
+              "18",
+              0,
+              0.306513309478762
+            ]
+          ],
+          "missing": [],
+          "ms": 30.156042000000525,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "answer": {
+            "status": "empty"
+          },
+          "q": "Jaki jest numer lotu do Tokio?",
+          "expected": [],
+          "hits": [
+            [
+              "23",
+              0,
+              0.3903440833091736
+            ],
+            [
+              "16",
+              0,
+              0.35633722359012165
+            ],
+            [
+              "2",
+              0,
+              0.35622079037304044
+            ],
+            [
+              "12",
+              0,
+              0.35219158841321463
+            ],
+            [
+              "3",
+              0,
+              0.3352085548390704
+            ]
+          ],
+          "missing": [],
+          "ms": 10.487499999999272,
+          "error": null,
+          "hit1": 0,
+          "hit5": 0,
+          "recall5": null,
+          "rr": 0
+        },
+        {
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Bring a laptop and headphones for the workshop.",
+                "quote": "Bring a laptop and headphones for the workshop.",
+                "doc": "11",
+                "version": "1",
+                "folder": "eval",
+                "title": "Workshop supplies",
+                "content": "Workshop supplies\nBring a laptop and headphones for the workshop.",
+                "pos": 18
+              },
+              {
+                "statement": "The workshop starts at noon in the cedar room.",
+                "quote": "The workshop starts at noon in the cedar room.",
+                "doc": "10",
+                "version": "1",
+                "folder": "eval",
+                "title": "Training",
+                "content": "Training\nThe workshop starts at noon in the cedar room.",
+                "pos": 9
+              }
+            ]
+          },
+          "q": "When does the workshop begin and what equipment should I bring?",
+          "expected": [
+            {
+              "doc": "10",
+              "version": "1",
+              "start": 9,
+              "end": 55
+            },
+            {
+              "doc": "11",
+              "version": "1",
+              "start": 18,
+              "end": 65
+            }
+          ],
+          "hits": [
+            [
+              "11",
+              0,
+              0.6664702494880634
+            ],
+            [
+              "10",
+              0,
+              0.6990843386276735
+            ],
+            [
+              "22",
+              0,
+              0.4413649238376254
+            ],
+            [
+              "20",
+              0,
+              0.4394004701674703
+            ],
+            [
+              "9",
+              0,
+              0.42245520754847954
+            ]
+          ],
+          "missing": [],
+          "ms": 10.721750000000611,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Send receipts to Alice within five days.",
+                "quote": "Send receipts to Alice within five days.",
+                "doc": "12",
+                "version": "1",
+                "folder": "eval",
+                "title": "Travel expenses",
+                "content": "Travel expenses\nSend receipts to Alice within five days.",
+                "pos": 16
+              }
+            ]
+          },
+          "q": "Who receives expense receipts?",
+          "expected": [
+            {
+              "doc": "12",
+              "version": "1",
+              "start": 16,
+              "end": 56
+            }
+          ],
+          "hits": [
+            [
+              "12",
+              0,
+              0.6466469728911483
+            ],
+            [
+              "13",
+              0,
+              0.4195173584839562
+            ],
+            [
+              "16",
+              0,
+              0.4137157242643019
+            ],
+            [
+              "20",
+              0,
+              0.3983247037708053
+            ],
+            [
+              "1",
+              0,
+              0.39136150350593235
+            ]
+          ],
+          "missing": [],
+          "ms": 28.586041999998997,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Release builds require approval from the team lead.",
+                "quote": "Release builds require approval from the team lead.",
+                "doc": "13",
+                "version": "1",
+                "folder": "eval",
+                "title": "Deployment",
+                "content": "Deployment\nRelease builds require approval from the team lead.",
+                "pos": 11
+              }
+            ]
+          },
+          "q": "Who signs off on releases?",
+          "expected": [
+            {
+              "doc": "13",
+              "version": "1",
+              "start": 11,
+              "end": 62
+            }
+          ],
+          "hits": [
+            [
+              "13",
+              0,
+              0.6202817559242249
+            ],
+            [
+              "0",
+              0,
+              0.38492366671562195
+            ],
+            [
+              "1",
+              0,
+              0.3782522493079976
+            ],
+            [
+              "8",
+              0,
+              0.3725097401445956
+            ],
+            [
+              "19",
+              0,
+              0.3569198250770569
+            ]
+          ],
+          "missing": [],
+          "ms": 27.223165999999765,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "answer": {
+            "status": "empty"
+          },
+          "q": "What is the Wi-Fi password?",
+          "expected": [],
+          "hits": [
+            [
+              "18",
+              0,
+              0.39608043432236006
+            ],
+            [
+              "0",
+              0,
+              0.3807068240221254
+            ],
+            [
+              "10",
+              0,
+              0.32955432005745466
+            ],
+            [
+              "3",
+              0,
+              0.32853454437234264
+            ],
+            [
+              "1",
+              0,
+              0.32372464764938935
+            ]
+          ],
+          "missing": [],
+          "ms": 9.62708399999974,
+          "error": null,
+          "hit1": 0,
+          "hit5": 0,
+          "recall5": null,
+          "rr": 0
+        },
+        {
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Water the tomatoes at sunrise.",
+                "quote": "Water the tomatoes at sunrise.",
+                "doc": "14",
+                "version": "1",
+                "folder": "eval",
+                "title": "Garden",
+                "content": "Garden\nWater the tomatoes at sunrise.",
+                "pos": 7
+              }
+            ]
+          },
+          "q": "Kiedy podlewać pomidory?",
+          "expected": [
+            {
+              "doc": "14",
+              "version": "1",
+              "start": 7,
+              "end": 37
+            }
+          ],
+          "hits": [
+            [
+              "14",
+              0,
+              0.5430373004719415
+            ],
+            [
+              "22",
+              0,
+              0.4487947432031776
+            ],
+            [
+              "5",
+              0,
+              0.37660721718202006
+            ],
+            [
+              "13",
+              0,
+              0.35992933630101176
+            ],
+            [
+              "4",
+              0,
+              0.35304519886586716
+            ]
+          ],
+          "missing": [],
+          "ms": 9.283750000002328,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "The sourdough loaf bakes for forty minutes.",
+                "quote": "The sourdough loaf bakes for forty minutes.",
+                "doc": "15",
+                "version": "1",
+                "folder": "eval",
+                "title": "Kitchen",
+                "content": "Kitchen\nThe sourdough loaf bakes for forty minutes.",
+                "pos": 8
+              }
+            ]
+          },
+          "q": "Ile minut piec chleb?",
+          "expected": [
+            {
+              "doc": "15",
+              "version": "1",
+              "start": 8,
+              "end": 51
+            }
+          ],
+          "hits": [
+            [
+              "15",
+              0,
+              0.5603459811416863
+            ],
+            [
+              "4",
+              0,
+              0.502088487397252
+            ],
+            [
+              "12",
+              0,
+              0.3577595481585918
+            ],
+            [
+              "10",
+              0,
+              0.3544465092154494
+            ],
+            [
+              "11",
+              0,
+              0.34327485223262677
+            ]
+          ],
+          "missing": [],
+          "ms": 27.33233399999881,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "600 złotych",
+                "quote": "Limit wydatków na transport to 600 złotych.",
+                "doc": "16",
+                "version": "1",
+                "folder": "eval",
+                "title": "Budżet",
+                "content": "Budżet\nLimit wydatków na transport to 600 złotych.",
+                "pos": 7
+              }
+            ]
+          },
+          "q": "How much can we spend on transportation?",
+          "expected": [
+            {
+              "doc": "16",
+              "version": "1",
+              "start": 7,
+              "end": 50
+            }
+          ],
+          "hits": [
+            [
+              "16",
+              0,
+              0.7040275158898854
+            ],
+            [
+              "23",
+              0,
+              0.47200709915076833
+            ],
+            [
+              "12",
+              0,
+              0.46027034757910823
+            ],
+            [
+              "21",
+              0,
+              0.37721530334858877
+            ],
+            [
+              "2",
+              0,
+              0.37205474876378564
+            ]
+          ],
+          "missing": [],
+          "ms": 10.50712499999645,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        },
+        {
+          "answer": {
+            "status": "ok",
+            "claims": [
+              {
+                "statement": "Do schroniska prowadzi zielony szlak.",
+                "quote": "Do schroniska prowadzi zielony szlak.",
+                "doc": "17",
+                "version": "1",
+                "folder": "eval",
+                "title": "Szlak",
+                "content": "Szlak\nDo schroniska prowadzi zielony szlak.",
+                "pos": 6
+              }
+            ]
+          },
+          "q": "Which trail leads to the mountain hut?",
+          "expected": [
+            {
+              "doc": "17",
+              "version": "1",
+              "start": 6,
+              "end": 43
+            }
+          ],
+          "hits": [
+            [
+              "17",
+              0,
+              0.48547339525978184
+            ],
+            [
+              "10",
+              0,
+              0.3808260844168462
+            ],
+            [
+              "22",
+              0,
+              0.35898850208589994
+            ],
+            [
+              "18",
+              0,
+              0.35875044114885657
+            ],
+            [
+              "13",
+              0,
+              0.3543774659183687
+            ]
+          ],
+          "missing": [],
+          "ms": 41.87408300000243,
+          "error": null,
+          "hit1": 1,
+          "hit5": 1,
+          "recall5": 1,
+          "rr": 1
+        }
+      ]
+    }
+  ]
+}
